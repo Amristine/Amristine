@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=aristine277@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=rajsinghtech9@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
@@ -31,7 +31,7 @@ Computer Science student specializing in Full Stack Development and AI/ML. I bui
 - 🎓 Final-year B.E. CSE (AI/ML) student
 - 💼 Full Stack Developer, working across frontend and backend
 - 🧠 Currently exploring AI agents, RAG pipelines, and LangChain
-- 📫 Reach me at **aristine277@gmail.com**
+- 📫 Reach me at **rajsinghtech9@gmail.com**
 
 <br/>
 
